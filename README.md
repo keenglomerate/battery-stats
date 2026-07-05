@@ -19,31 +19,7 @@ Supports **Linux**, **macOS**, and **Windows** out of the box.
 ---
 
 ## Preview
-```ansi
-  ┌────────────────────────────────────────────────────────┐
-  │             🔋 BATTERY DIAGNOSTIC DASHBOARD            │
-  └────────────────────────────────────────────────────────┘
-
-  Device 1: BAT0 (Celxpert LNV-5B10W13897)
-  Status: [DISCHARGING] 🔋
-
-  [STATE OF CHARGE (SOC)]
-  [███████████░░░░░░░░░░░░░░░░░░░] 37.0%
-
-  [STATE OF HEALTH (SOH)] (38.69 Wh / 45.73 Wh)
-  [█████████████████████████░░░░░] 84.6%
-  Health Category: Good
-
-  TECHNICAL DETAILS:
-  ├─ Voltage:            10.66 V
-  ├─ Power Draw:         11.11 W
-  ├─ Charge Cycles:      304 cycles
-  └─ Time Until Empty:   1h 18m
-
-  HEALTH ASSESSMENT:
-  ● Good condition. Typical wear for an active device. No actions
-    are required at this time.
-```
+![Battery Diagnostics Dashboard Preview](preview.jpg)
 
 ---
 
