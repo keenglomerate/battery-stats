@@ -28,7 +28,7 @@ Supports **Linux**, **macOS**, and **Windows** out of the box.
 Simply clone the repository and run the script:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/keenglomerate/battery-stats
 cd battery-stats
 chmod +x battery_stats.py
 ./battery_stats.py
