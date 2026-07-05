@@ -19,7 +19,7 @@ Supports **Linux**, **macOS**, and **Windows** out of the box.
 ---
 
 ## Preview
-![Battery Diagnostics Dashboard Preview](preview.jpg)
+![Battery Diagnostics Dashboard Preview](battery-stats.png)
 
 ---
 
